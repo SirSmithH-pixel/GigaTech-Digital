@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GigaTech Digital | Soporte Técnico y Sistemas Sencillos para Negocios</title>
+  <meta name="description" content="Soporte técnico confiable de computadoras y creación de sistemas sencillos para pequeños negocios. Tu computadora rápida y tu negocio organizado, sin complicaciones.">
+  <meta name="keywords" content="soporte técnico, formateo pc, mantenimiento laptop, programas oficina, sistemas para negocios, control ventas inventario, lima peru">
+  <meta name="theme-color" content="#0a192f">
+
+  <!-- Open Graph / Redes Sociales -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="GigaTech Digital | Tu computadora rápida y tu negocio organizado">
+  <meta property="og:description" content="Soporte técnico garantizado y sistemas fáciles a medida para pequeños negocios. Atención directa por WhatsApp.">
+  
+  <!-- Google Fonts: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Estilos principales -->
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23059669'><path d='M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm1 14.5h-2v-2h2zm0-4h-2V7h2z'/></svg>">
+</head>
+<body>
+
+  <!-- Barra de aviso superior / Disponibilidad -->
+  <aside class="top-bar" aria-label="Aviso de disponibilidad">
+    <div class="container top-bar__content">
+      <div class="top-bar__status">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>Atención activa hoy por WhatsApp en todo Lima y remoto</span>
+      </div>
+      <a href="https://wa.me/51906718673?text=Hola%20GigaTech%20Digital%2C%20quisiera%20hacer%20una%20consulta%20r%C3%A1pida." class="top-bar__link" target="_blank" rel="noopener noreferrer">
+        <svg class="icon-inline" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span>+51 906 718 673</span>
+      </a>
+    </div>
+  </aside>
+
+  <!-- Encabezado / Barra de navegación -->
+  <header class="header" id="header">
+    <div class="container header__container">
+      <a href="#" class="brand" aria-label="GigaTech Digital - Inicio">
+        <div class="brand__logo" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+            <line x1="8" y1="21" x2="16" y2="21"></line>
+            <line x1="12" y1="17" x2="12" y2="21"></line>
+            <polyline points="7 10 10 7 13 10"></polyline>
+            <line x1="10" y1="7" x2="10" y2="13"></line>
+          </svg>
+        </div>
+        <div class="brand__text">
+          <span class="brand__name">GigaTech<span class="brand__accent">Digital</span></span>
+          <span class="brand__tag">Tecnología sin complicaciones</span>
+        </div>
+      </a>
+
+      <!-- Navegación de escritorio -->
+      <nav class="nav" id="nav-menu" aria-label="Navegación principal">
+        <ul class="nav__list">
+          <li class="nav__item"><a href="#inicio" class="nav__link active">Inicio</a></li>
+          <li class="nav__item"><a href="#servicios" class="nav__link">Servicios</a></li>
+          <li class="nav__item"><a href="#como-trabajamos" class="nav__link">Cómo trabajamos</a></li>
+          <li class="nav__item"><a href="#por-que-elegirnos" class="nav__link">Beneficios</a></li>
+          <li class="nav__item"><a href="#preguntas-frecuentes" class="nav__link">Preguntas</a></li>
+        </ul>
+      </nav>
+
+      <!-- Botón WhatsApp Header -->
+      <div class="header__actions">
+        <a href="https://wa.me/51906718673?text=Hola%20GigaTech%20Digital%2C%20quisiera%20solicitar%20un%20presupuesto." class="btn btn--whatsapp btn--sm" target="_blank" rel="noopener noreferrer">
+          <svg class="icon-whatsapp" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 2C6.516 2 2.019 6.495 2.019 12.011c0 1.905.539 3.738 1.562 5.32L2 22l4.825-1.547a10.01 10.01 0 0 0 5.206 1.458h.005c5.514 0 10.011-4.496 10.011-10.011 0-2.673-1.041-5.186-2.931-7.075A9.95 9.95 0 0 0 12.031 2zm0 18.271h-.004a8.29 8.29 0 0 1-4.228-1.157l-.303-.18-2.863.918.937-2.793-.198-.315a8.29 8.29 0 0 1-1.277-4.733c0-4.577 3.724-8.301 8.306-8.301 2.218 0 4.303.864 5.871 2.433a8.27 8.27 0 0 1 2.43 5.873c0 4.58-3.725 8.304-8.302 8.304zm4.551-6.216c-.249-.125-1.477-.729-1.706-.812-.229-.083-.395-.125-.561.125-.166.25-.644.812-.789.979-.145.166-.291.187-.541.062-.25-.125-1.054-.388-2.008-1.239-.743-.663-1.245-1.482-1.39-1.732-.146-.25-.016-.385.109-.509.112-.112.25-.291.375-.437.125-.145.166-.25.249-.416.083-.166.042-.312-.021-.437-.062-.125-.561-1.352-.769-1.852-.203-.487-.409-.42-.561-.428l-.479-.008c-.166 0-.437.062-.666.312-.229.25-.873.854-.873 2.081 0 1.228.894 2.414 1.019 2.581.125.166 1.76 2.688 4.263 3.769.596.257 1.061.411 1.424.526.6.19 1.145.163 1.576.099.481-.072 1.477-.604 1.685-1.187.208-.583.208-1.083.146-1.187-.063-.104-.229-.166-.479-.291z"/></svg>
+          <span>Escribir ahora</span>
+        </a>
+
+        <!-- Botón de menú móvil -->
+        <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="nav-menu">
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- SECCIÓN HERO -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <div class="hero__badge">
+            <span class="hero__badge-icon" aria-hidden="true">⚡</span>
+            <span>Atención rápida • Precios transparentes • Garantía</span>
+          </div>
+
+          <h1 class="hero__title">
+            Tu computadora <span class="highlight-text">rápida</span> y tu negocio <span class="highlight-text highlight-text--emerald">organizado</span>, sin complicaciones.
+          </h1>
+
+          <p class="hero__description">
+            ¿Tu laptop se congela o tarda en abrir programas? ¿Aún anotas tus ventas e inventario en cuadernos o un Excel enredado? En <strong>GigaTech Digital</strong> solucionamos tus problemas tecnológicos con lenguaje simple, soluciones prácticas y atención directa por WhatsApp.
+          </p>
+
+          <div class="hero__ctas">
+            <a href="https://wa.me/51906718673?text=Hola%20GigaTech%20Digital%2C%20quisiera%20pedir%20un%20diagn%C3%B3stico%20o%20cotizaci%C3%B3n%20para%20mi%20caso." class="btn btn--whatsapp btn--lg pulse-subtle" target="_blank" rel="noopener noreferrer">
+              <svg class="icon-whatsapp" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 2C6.516 2 2.019 6.495 2.019 12.011c0 1.905.539 3.738 1.562 5.32L2 22l4.825-1.547a10.01 10.01 0 0 0 5.206 1.458h.005c5.514 0 10.011-4.496 10.011-10.011 0-2.673-1.041-5.186-2.931-7.075A9.95 9.95 0 0 0 12.031 2zm0 18.271h-.004a8.29 8.29 0 0 1-4.228-1.157l-.303-.18-2.863.918.937-2.793-.198-.315a8.29 8.29 0 0 1-1.277-4.733c0-4.577 3.724-8.301 8.306-8.301 2.218 0 4.303.864 5.871 2.433a8.27 8.27 0 0 1 2.43 5.873c0 4.58-3.725 8.304-8.302 8.304zm4.551-6.216c-.249-.125-1.477-.729-1.706-.812-.229-.083-.395-.125-.561.125-.166.25-.644.812-.789.979-.145.166-.291.187-.541.062-.25-.125-1.054-.388-2.008-1.239-.743-.663-1.245-1.482-1.39-1.732-.146-.25-.016-.385.109-.509.112-.112.25-.291.375-.437.125-.145.166-.25.249-.416.083-.166.042-.312-.021-.437-.062-.125-.561-1.352-.769-1.852-.203-.487-.409-.42-.561-.428l-.479-.008c-.166 0-.437.062-.666.312-.229.25-.873.854-.873 2.081 0 1.228.894 2.414 1.019 2.581.125.166 1.76 2.688 4.263 3.769.596.257 1.061.411 1.424.526.6.19 1.145.163 1.576.099.481-.072 1.477-.604 1.685-1.187.208-.583.208-1.083.146-1.187-.063-.104-.229-.166-.479-.291z"/></svg>
+              <span>Consultar por WhatsApp</span>
+            </a>
+            <a href="#servicios" class="btn btn--secondary btn--lg">
+              <span>Explorar Servicios</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+
+          <!-- Puntos clave rápidos -->
+          <ul class="hero__bullets" aria-label="Beneficios destacados">
+            <li>
+              <svg class="bullet-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Diagnóstico honesto sin rodeos</span>
+            </li>
+            <li>
+              <svg class="bullet-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Tus fotos y archivos 100% protegidos</span>
+            </li>
+            <li>
+              <svg class="bullet-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Sistemas fáciles de usar desde el primer día</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Tarjeta visual de impacto en el Hero -->
+        <div class="hero__visual">
+          <div class="hero-card-stack">
+            <!-- Tarjeta 1: Estado PC -->
+            <div class="glass-card glass-card--pc">
+              <div class="glass-card__header">
+                <div class="glass-badge glass-badge--speed">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                  <span>Rendimiento al 100%</span>
+                </div>
+                <span class="glass-status">Optimizado</span>
+              </div>
+              <h3 class="glass-card__title">Tu PC o Laptop lista para trabajar</h3>
+              <p class="glass-card__text">Cero virus, sin pantallas azules y encendido en segundos.</p>
+              <div class="glass-meter">
+                <div class="glass-meter__bar" style="width: 96%;"></div>
+              </div>
+              <div class="glass-meter__labels">
+                <span>Velocidad de arranque</span>
+                <strong>+300% más veloz</strong>
+              </div>
+            </div>
+
+            <!-- Tarjeta 2: Tu Negocio en Control -->
+            <div class="glass-card glass-card--business">
+              <div class="glass-card__header">
+                <div class="glass-badge glass-badge--biz">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                  <span>Control de Negocio</span>
+                </div>
+                <span class="glass-tag">Adiós Excel enredado</span>
+              </div>
+              <h3 class="glass-card__title">Ventas e Inventario al día</h3>
+              <p class="glass-card__text">Registra tus cobros en 2 clics y sabe con exactitud cuánto ganas cada día.</p>
+              <div class="mini-stats-grid">
+                <div class="mini-stat">
+                  <span class="mini-stat__num">0 errores</span>
+                  <span class="mini-stat__lbl">en cuentas</span>
+                </div>
+                <div class="mini-stat">
+                  <span class="mini-stat__num">100%</span>
+                  <span class="mini-stat__lbl">fácil de usar</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BARRA DE CONFIANZA / MÉTRICAS CLAVE -->
+    <section class="trust-strip" aria-label="Puntos de confianza">
+      <div class="container trust-strip__grid">
+        <div class="trust-item">
+          <div class="trust-item__icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+          </div>
+          <div>
+            <h4 class="trust-item__title">Garantía Real</h4>
+            <p class="trust-item__desc">Soporte post-servicio y asesoría si tienes cualquier duda.</p>
+          </div>
+        </div>
+
+        <div class="trust-item">
+          <div class="trust-item__icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 14 14"></polyline></svg>
+          </div>
+          <div>
+            <h4 class="trust-item__title">Atención Ágil</h4>
+            <p class="trust-item__desc">Coordinamos de inmediato por WhatsApp con horarios flexibles.</p>
+          </div>
+        </div>
+
+        <div class="trust-item">
+          <div class="trust-item__icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+          </div>
+          <div>
+            <h4 class="trust-item__title">Privacidad Total</h4>
+            <p class="trust-item__desc">Tus fotos personales, archivos y claves jamás se tocan.</p>
+          </div>
+        </div>
+
+        <div class="trust-item">
+          <div class="trust-item__icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+          </div>
+          <div>
+            <h4 class="trust-item__title">Cero Tecnicismos</h4>
+            <p class="trust-item__desc">Te explicamos todo con peras y manzanas, sin palabras raras.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN DE SERVICIOS (4 TARJETAS CLARAS CON WHATSAPP) -->
+    <section class="section services" id="servicios">
+      <div class="container">
+        <div class="section__header text-center">
+          <span class="section__tag">Nuestros Servicios</span>
+          <h2 class="section__title">Soluciones claras para tu computadora y tu negocio</h2>
+          <p class="section__subtitle">
+            Elige el servicio que necesitas y escríbenos directamente. Te responderemos en minutos con un presupuesto transparente.
+          </p>
+        </div>
+
+        <div class="services__grid">
+          <!-- Tarjeta 1: Formateo y Optimización -->
+          <article class="service-card" id="servicio-formateo">
+            <div class="service-card__top">
+              <span class="service-card__badge">Más solicitado</span>
+              <div class="service-card__icon-wrapper" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                  <line x1="8" y1="21" x2="16" y2="21"></line>
+                  <line x1="12" y1="17" x2="12" y2="21"></line>
+                  <path d="M16 8l-4 4-2-2"></path>
+                </svg>
+              </div>
+            </div>
+
+            <h3 class="service-card__title">1. Formateo y Optimización de PC/Laptop</h3>
+            
+            <p class="service-card__description">
+              Instalación limpia del sistema, eliminación de virus y mejora de velocidad para que tu equipo trabaje como nuevo.
+            </p>
+
+            <div class="service-card__details">
+              <span class="service-card__subtitle">¿Qué incluye?</span>
+              <ul class="service-card__list">
+                <li>
+                  <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Respaldo seguro de tus fotos y documentos importantes</span>
+                </li>
+                <li>
+                  <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Instalación limpia de Windows sin archivos basura</span>
+                </li>
+                <li>
+                  <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Eliminación total de virus, troyanos y programas espía</span>
+                </li>
+                <li>
+                  <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Ajustes de velocidad en arranque y disco duro</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="service-card__footer">
+              <a href="https://wa.me/51906718673?text=Hola%20GigaTech%20Digital%2C%20me%20interesa%20el%20servicio%20de%20Formateo%20y%20Optimizaci%C3%B3n%20de%20PC%2FLaptop.%20%C2%BFMe%20podr%C3%ADas%20dar%20informaci%C3%B3n%20de%20costo%20y%20tiempos%3F" class="btn btn--whatsapp btn--full" target="_blank" rel="noopener noreferrer">
+                <svg class="icon-whatsapp" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 2C6.516 2 2.019 6.495 2.019 12.011c0 1.905.539 3.738 1.562 5.32L2 22l4.825-1.547a10.01 10.01 0 0 0 5.206 1.458h.005c5.514 0 10.011-4.496 10.011-10.011 0-2.673-1.041-5.186-2.931-7.075A9.95 9.95 0 0 0 12.031 2zm0 18.271h-.004a8.29 8.29 0 0 1-4.228-1.157l-.303-.18-2.863.918.937-2.793-.198-.315a8.29 8.29 0 0 1-1.277-4.733c0-4.577 3.724-8.301 8.306-8.301 2.218 0 4.303.864 5.871 2.433a8.27 8.27 0 0 1 2.43 5.873c0 4.58-3.725 8.304-8.302 8.304zm4.551-6.216c-.249-.125-1.477-.729-1.706-.812-.229-.083-.395-.125-.561.125-.166.25-.644.812-.789.979-.145.166-.291.187-.541.062-.25-.125-1.054-.388-2.008-1.239-.743-.663-1.245-1.482-1.39-1.732-.146-.25-.016-.385.109-.509.112-.112.25-.291.375-.437.125-.145.166-.25.249-.416.083-.166.042-.312-.021-.437-.062-.125-.561-1.352-.769-1.852-.203-.487-.409-.42-.561-.428l-.479-.008c-.166 0-.437.062-.666.312-.229.25-.873.854-.873 2.081 0 1.228.894 2.414 1.019 2.581.125.166 1.76 2.688 4.263 3.769.596.257 1.061.411 1.424.526.6.19 1.145.163 1.576.099.481-.072 1.477-.604 1.685-1.187.208-.583.208-1.083.146-1.187-.063-.104-.229-.166-.479-.291z"/></svg>
+                <span>Cotizar Formateo por WhatsApp</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Tarjeta 2: Mantenimiento Preventivo -->
+          <article class="service-card" id="servicio-mantenimiento">
+            <div class="service-card__top">
+              <span class="service-card__badge service-card__badge--neutral">Cuidado del equipo</span>
+              <div class="service-card__icon-wrapper" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+                </svg>
+              </div>
+            </div>
+
+            <h3 class="service-card__title">2. Mantenimiento Preventivo</h3>
+            
+            <p class="service-card__description">
+              Revisión general, limpieza y puesta a punto para evitar lentitud, sobrecalentamiento y fallas inesperadas.
+            </p>
+
+            <div class="service-card__details">
+              <span class="service-card__subtitle">¿Qué incluye?</span>
+              <ul class="service-card__list">
+                <li>
+                  <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Limpieza de polvo interno y ventiladores para enfriar mejor</span>
+                </li>
+                <li>
+                  <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Cambio de pasta térmica (según estado y diagnóstico)</span>
+                </li>
+                <li>
+                  <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Depuración de archivos temporales que saturan tu memoria</span>
+                </li>
+                <li>
+                  <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Revisión del estado de salud de tu disco y batería</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="service-card__footer">
+              <a href="https://wa.me/51906718673?text=Hola%20GigaTech%20Digital%2C%20quisiera%20agendar%20un%20Mantenimiento%20Preventivo%20para%20mi%20computadora%20o%20laptop." class="btn btn--whatsapp btn--full" target="_blank" rel="noopener noreferrer">
+                <svg class="icon-whatsapp" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 2C6.516 2 2.019 6.495 2.019 12.011c0 1.905.539 3.738 1.562 5.32L2 22l4.825-1.547a10.01 10.01 0 0 0 5.206 1.458h.005c5.514 0 10.011-4.496 10.011-10.011 0-2.673-1.041-5.186-2.931-7.075A9.95 9.95 0 0 0 12.031 2zm0 18.271h-.004a8.29 8.29 0 0 1-4.228-1.157l-.303-.18-2.863.918.937-2.793-.198-.315a8.29 8.29 0 0 1-1.277-4.733c0-4.577 3.724-8.301 8.306-8.301 2.218 0 4.303.864 5.871 2.433a8.27 8.27 0 0 1 2.43 5.873c0 4.58-3.725 8.304-8.302 8.304zm4.551-6.216c-.249-.125-1.477-.729-1.706-.812-.229-.083-.395-.125-.561.125-.166.25-.644.812-.789.979-.145.166-.291.187-.541.062-.25-.125-1.054-.388-2.008-1.239-.743-.663-1.245-1.482-1.39-1.732-.146-.25-.016-.385.109-.509.112-.112.25-.291.375-.437.125-.145.166-.25.249-.416.083-.166.042-.312-.021-.437-.062-.125-.561-1.352-.769-1.852-.203-.487-.409-.42-.561-.428l-.479-.008c-.166 0-.437.062-.666.312-.229.25-.873.854-.873 2.081 0 1.228.894 2.414 1.019 2.581.125.166 1.76 2.688 4.263 3.769.596.257 1.061.411 1.424.526.6.19 1.145.163 1.576.099.481-.072 1.477-.604 1.685-1.187.208-.583.208-1.083.146-1.187-.063-.104-.229-.166-.479-.291z"/></svg>
+                <span>Agendar Mantenimiento por WhatsApp</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Tarjeta 3: Instalación de Programas de Oficina -->
+          <article class="service-card" id="servicio-programas">
+            <div class="service-card__top">
+              <span class="service-card__badge service-card__badge--neutral">Listo para trabajar</span>
+              <div class="service-card__icon-wrapper" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="16" y1="13" x2="8" y2="13"></line>
+                  <line x1="16" y1="17" x2="8" y2="17"></line>
+                  <polyline points="10 9 9 9 8 9"></polyline>
+                </svg>
+              </div>
+            </div>
+
+            <h3 class="service-card__title">3. Instalación de Programas de Oficina</h3>
+            
+            <p class="service-card__description">
+              Configuración de paquete Office, lectores PDF y herramientas esenciales listas para trabajar o estudiar.
+            </p>
+
+            <div class="service-card__details">
+              <span class="service-card__subtitle">¿Qué incluye?</span>
+              <ul class="service-card__list">
+                <li>
+                  <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Microsoft Office completo (Word, Excel, PowerPoint, Outlook)</span>
+                </li>
+                <li>
+                  <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Lectores y editores de archivos PDF ligeros</span>
+                </li>
+                <li>
+                  <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Navegadores seguros configurados con bloqueador de anuncios</span>
+                </li>
+                <li>
+                  <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Descompresores (WinRAR/7-Zip) y utilitarios para tu día a día</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="service-card__footer">
+              <a href="https://wa.me/51906718673?text=Hola%20GigaTech%20Digital%2C%20necesito%20instalar%20programas%20de%20oficina%20(Office%2C%20PDF%20y%20herramientas)%20en%20mi%20equipo." class="btn btn--whatsapp btn--full" target="_blank" rel="noopener noreferrer">
+                <svg class="icon-whatsapp" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 2C6.516 2 2.019 6.495 2.019 12.011c0 1.905.539 3.738 1.562 5.32L2 22l4.825-1.547a10.01 10.01 0 0 0 5.206 1.458h.005c5.514 0 10.011-4.496 10.011-10.011 0-2.673-1.041-5.186-2.931-7.075A9.95 9.95 0 0 0 12.031 2zm0 18.271h-.004a8.29 8.29 0 0 1-4.228-1.157l-.303-.18-2.863.918.937-2.793-.198-.315a8.29 8.29 0 0 1-1.277-4.733c0-4.577 3.724-8.301 8.306-8.301 2.218 0 4.303.864 5.871 2.433a8.27 8.27 0 0 1 2.43 5.873c0 4.58-3.725 8.304-8.302 8.304zm4.551-6.216c-.249-.125-1.477-.729-1.706-.812-.229-.083-.395-.125-.561.125-.166.25-.644.812-.789.979-.145.166-.291.187-.541.062-.25-.125-1.054-.388-2.008-1.239-.743-.663-1.245-1.482-1.39-1.732-.146-.25-.016-.385.109-.509.112-.112.25-.291.375-.437.125-.145.166-.25.249-.416.083-.166.042-.312-.021-.437-.062-.125-.561-1.352-.769-1.852-.203-.487-.409-.42-.561-.428l-.479-.008c-.166 0-.437.062-.666.312-.229.25-.873.854-.873 2.081 0 1.228.894 2.414 1.019 2.581.125.166 1.76 2.688 4.263 3.769.596.257 1.061.411 1.424.526.6.19 1.145.163 1.576.099.481-.072 1.477-.604 1.685-1.187.208-.583.208-1.083.146-1.187-.063-.104-.229-.166-.479-.291z"/></svg>
+                <span>Pedir Programas por WhatsApp</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Tarjeta 4: Sistemas Básicos para Negocios -->
+          <article class="service-card service-card--featured" id="servicio-sistemas">
+            <div class="service-card__top">
+              <span class="service-card__badge service-card__badge--star">Para tu Negocio</span>
+              <div class="service-card__icon-wrapper" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                  <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                  <line x1="9" y1="7" x2="15" y2="7"></line>
+                  <line x1="9" y1="11" x2="13" y2="11"></line>
+                </svg>
+              </div>
+            </div>
+
+            <h3 class="service-card__title">4. Sistemas Básicos para Negocios</h3>
+            
+            <p class="service-card__description">
+              Proyectos sencillos y a medida para controlar ventas, clientes o inventario, dejando atrás los cuadernos a mano y las hojas de Excel desordenadas.
+            </p>
+
+            <div class="service-card__details">
+              <span class="service-card__subtitle">¿Qué incluye?</span>
+              <ul class="service-card__list">
+                <li>
+                  <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Registro rápido de ventas y emisión de notas o recibos</span>
+                </li>
+                <li>
+                  <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Control de stock con alerta automática de productos por agotarse</span>
+                </li>
+                <li>
+                  <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Reporte diario de ganancias para saber cuánto ingresó a caja</span>
+                </li>
+                <li>
+                  <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Capacitación personalizada y muy fácil: no necesitas ser experto</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="service-card__footer">
+              <a href="https://wa.me/51906718673?text=Hola%20GigaTech%20Digital%2C%20tengo%20un%20negocio%20y%20quiero%20cotizar%20un%20sistema%20b%C3%A1sico%20y%20sencillo%20para%20ventas%20e%20inventario." class="btn btn--whatsapp btn--full" target="_blank" rel="noopener noreferrer">
+                <svg class="icon-whatsapp" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 2C6.516 2 2.019 6.495 2.019 12.011c0 1.905.539 3.738 1.562 5.32L2 22l4.825-1.547a10.01 10.01 0 0 0 5.206 1.458h.005c5.514 0 10.011-4.496 10.011-10.011 0-2.673-1.041-5.186-2.931-7.075A9.95 9.95 0 0 0 12.031 2zm0 18.271h-.004a8.29 8.29 0 0 1-4.228-1.157l-.303-.18-2.863.918.937-2.793-.198-.315a8.29 8.29 0 0 1-1.277-4.733c0-4.577 3.724-8.301 8.306-8.301 2.218 0 4.303.864 5.871 2.433a8.27 8.27 0 0 1 2.43 5.873c0 4.58-3.725 8.304-8.302 8.304zm4.551-6.216c-.249-.125-1.477-.729-1.706-.812-.229-.083-.395-.125-.561.125-.166.25-.644.812-.789.979-.145.166-.291.187-.541.062-.25-.125-1.054-.388-2.008-1.239-.743-.663-1.245-1.482-1.39-1.732-.146-.25-.016-.385.109-.509.112-.112.25-.291.375-.437.125-.145.166-.25.249-.416.083-.166.042-.312-.021-.437-.062-.125-.561-1.352-.769-1.852-.203-.487-.409-.42-.561-.428l-.479-.008c-.166 0-.437.062-.666.312-.229.25-.873.854-.873 2.081 0 1.228.894 2.414 1.019 2.581.125.166 1.76 2.688 4.263 3.769.596.257 1.061.411 1.424.526.6.19 1.145.163 1.576.099.481-.072 1.477-.604 1.685-1.187.208-.583.208-1.083.146-1.187-.063-.104-.229-.166-.479-.291z"/></svg>
+                <span>Cotizar Sistema para mi Negocio</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN CÓMO TRABAJAMOS (3 PASOS SIMPLES) -->
+    <section class="section section--light" id="como-trabajamos">
+      <div class="container">
+        <div class="section__header text-center">
+          <span class="section__tag">Proceso sin enredos</span>
+          <h2 class="section__title">¿Cómo trabajamos? En 3 pasos simples</h2>
+          <p class="section__subtitle">
+            Sin formularios interminables ni términos confusos. Todo el proceso es directo y transparente.
+          </p>
+        </div>
+
+        <div class="steps__grid">
+          <!-- Paso 1 -->
+          <div class="step-card">
+            <div class="step-card__number" aria-hidden="true">1</div>
+            <div class="step-card__icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+              </svg>
+            </div>
+            <h3 class="step-card__title">1. Nos escribes por WhatsApp</h3>
+            <p class="step-card__desc">
+              Cuéntanos con tus propias palabras qué le ocurre a tu computadora (está lenta, no abre programas, etc.) o qué proceso te gustaría ordenar en tu negocio.
+            </p>
+            <span class="step-card__hint">Respuesta rápida y cordial</span>
+          </div>
+
+          <!-- Paso 2 -->
+          <div class="step-card">
+            <div class="step-card__number" aria-hidden="true">2</div>
+            <div class="step-card__icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+              </svg>
+            </div>
+            <h3 class="step-card__title">2. Diagnóstico y presupuesto claro</h3>
+            <p class="step-card__desc">
+              Te decimos con total honestidad cuál es la solución real y el precio exacto antes de empezar. No cobramos extras inesperados ni inventamos fallas.
+            </p>
+            <span class="step-card__hint">Precio cerrado y transparente</span>
+          </div>
+
+          <!-- Paso 3 -->
+          <div class="step-card">
+            <div class="step-card__number" aria-hidden="true">3</div>
+            <div class="step-card__icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+              </svg>
+            </div>
+            <h3 class="step-card__title">3. Solución lista y con garantía</h3>
+            <p class="step-card__desc">
+              Realizamos el servicio puntualmente. Te entregamos tu computadora volando o tu sistema funcionando con una explicación paso a paso para que te sientas seguro.
+            </p>
+            <span class="step-card__hint">Soporte y garantía activa</span>
+          </div>
+        </div>
+
+        <div class="steps__cta text-center">
+          <p class="steps__cta-text">¿Listo para comenzar a trabajar cómodamente?</p>
+          <a href="https://wa.me/51906718673?text=Hola%20GigaTech%20Digital%2C%20quiero%20iniciar%20el%20Paso%201%20y%20hacerles%20una%20consulta." class="btn btn--whatsapp btn--lg" target="_blank" rel="noopener noreferrer">
+            <svg class="icon-whatsapp" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 2C6.516 2 2.019 6.495 2.019 12.011c0 1.905.539 3.738 1.562 5.32L2 22l4.825-1.547a10.01 10.01 0 0 0 5.206 1.458h.005c5.514 0 10.011-4.496 10.011-10.011 0-2.673-1.041-5.186-2.931-7.075A9.95 9.95 0 0 0 12.031 2zm0 18.271h-.004a8.29 8.29 0 0 1-4.228-1.157l-.303-.18-2.863.918.937-2.793-.198-.315a8.29 8.29 0 0 1-1.277-4.733c0-4.577 3.724-8.301 8.306-8.301 2.218 0 4.303.864 5.871 2.433a8.27 8.27 0 0 1 2.43 5.873c0 4.58-3.725 8.304-8.302 8.304zm4.551-6.216c-.249-.125-1.477-.729-1.706-.812-.229-.083-.395-.125-.561.125-.166.25-.644.812-.789.979-.145.166-.291.187-.541.062-.25-.125-1.054-.388-2.008-1.239-.743-.663-1.245-1.482-1.39-1.732-.146-.25-.016-.385.109-.509.112-.112.25-.291.375-.437.125-.145.166-.25.249-.416.083-.166.042-.312-.021-.437-.062-.125-.561-1.352-.769-1.852-.203-.487-.409-.42-.561-.428l-.479-.008c-.166 0-.437.062-.666.312-.229.25-.873.854-.873 2.081 0 1.228.894 2.414 1.019 2.581.125.166 1.76 2.688 4.263 3.769.596.257 1.061.411 1.424.526.6.19 1.145.163 1.576.099.481-.072 1.477-.604 1.685-1.187.208-.583.208-1.083.146-1.187-.063-.104-.229-.166-.479-.291z"/></svg>
+            <span>Iniciar contacto por WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN BENEFICIOS / POR QUÉ ELEGIRNOS -->
+    <section class="section" id="por-que-elegirnos">
+      <div class="container">
+        <div class="benefits-layout">
+          <div class="benefits-intro">
+            <span class="section__tag">¿Por qué confiar en nosotros?</span>
+            <h2 class="section__title">Trato directo, honestidad y soluciones que sí funcionan</h2>
+            <p class="section__subtitle">
+              Sabemos lo frustrante que es llevar una máquina al técnico y recibir cobros excesivos o explicaciones que nadie entiende. En GigaTech Digital nos enfocamos en darte tranquilidad.
+            </p>
+
+            <div class="quote-card">
+              <p class="quote-card__text">
+                "No te vendemos piezas que no necesitas ni te llenamos la cabeza de tecnicismos. Queremos que tu computadora funcione bien y que tu negocio crezca ordenado."
+              </p>
+              <span class="quote-card__author">— Equipo GigaTech Digital</span>
+            </div>
+          </div>
+
+          <div class="benefits-grid">
+            <div class="benefit-box">
+              <div class="benefit-box__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+              </div>
+              <h3 class="benefit-box__title">Diagnóstico 100% sincero</h3>
+              <p class="benefit-box__desc">Revisamos tu caso a fondo. Si tu equipo solo necesita un mantenimiento ligero, te diremos exactamente eso sin cobrarte por cosas que no hacen falta.</p>
+            </div>
+
+            <div class="benefit-box">
+              <div class="benefit-box__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+              </div>
+              <h3 class="benefit-box__title">Tus archivos bajo llave</h3>
+              <p class="benefit-box__desc">Tus fotos familiares, bases de clientes y documentos son sagrados. Garantizamos confidencialidad absoluta y respaldos intactos.</p>
+            </div>
+
+            <div class="benefit-box">
+              <div class="benefit-box__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+              </div>
+              <h3 class="benefit-box__title">Sistemas hechos para personas reales</h3>
+              <p class="benefit-box__desc">No necesitas cursos de computación. Nuestros sistemas para bodegas, talleres o pequeños comercios son visuales, intuitivos y en español simple.</p>
+            </div>
+
+            <div class="benefit-box">
+              <div class="benefit-box__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+              </div>
+              <h3 class="benefit-box__title">Acompañamiento post-servicio</h3>
+              <p class="benefit-box__desc">No nos desaparecemos después de entregar el trabajo. Si algo no recuerdas cómo se hacía, nos mandas un WhatsApp y te guiamos con gusto.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN PREGUNTAS FRECUENTES (FAQ) -->
+    <section class="section section--light" id="preguntas-frecuentes">
+      <div class="container container--narrow">
+        <div class="section__header text-center">
+          <span class="section__tag">Resolvemos tus dudas</span>
+          <h2 class="section__title">Preguntas Frecuentes</h2>
+          <p class="section__subtitle">
+            Aquí tienes respuestas a las consultas más comunes antes de escribirnos.
+          </p>
+        </div>
+
+        <div class="faq__list" role="region" aria-label="Lista de preguntas frecuentes">
+          <!-- FAQ 1 -->
+          <div class="faq-item">
+            <button class="faq-item__trigger" aria-expanded="false">
+              <span class="faq-item__question">¿Se van a borrar mis fotos, música o documentos al formatear?</span>
+              <span class="faq-item__arrow" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </span>
+            </button>
+            <div class="faq-item__content">
+              <p>
+                <strong>¡No te preocupes!</strong> Antes de cualquier formateo realizamos un respaldo completo de tus carpetas personales (Documentos, Escritorio, Descargas, Fotos, Videos). Solo borramos el sistema operativo dañado o con virus, y volvemos a colocar todos tus archivos en su lugar exacto.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ 2 -->
+          <div class="faq-item">
+            <button class="faq-item__trigger" aria-expanded="false">
+              <span class="faq-item__question">¿Cómo sé si mi equipo necesita formateo o solo mantenimiento?</span>
+              <span class="faq-item__arrow" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </span>
+            </button>
+            <div class="faq-item__content">
+              <p>
+                Si tu equipo calienta demasiado y hace ruido el ventilador pero el sistema responde bien, usualmente requiere <strong>mantenimiento físico</strong>. Si salen anuncios extraños, se cuelga con frecuencia o no abre programas, generalmente necesita <strong>optimización o formateo</strong>. Escríbenos por WhatsApp y te orientamos al instante.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ 3 -->
+          <div class="faq-item">
+            <button class="faq-item__trigger" aria-expanded="false">
+              <span class="faq-item__question">¿Para qué tipo de negocios sirven los sistemas básicos?</span>
+              <span class="faq-item__arrow" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </span>
+            </button>
+            <div class="faq-item__content">
+              <p>
+                Son ideales para bodegas, minimarkets, ferreterías, tiendas de ropa, talleres mecánicos, librerías y pequeños consultorios o servicios independientes que actualmente anotan todo en cuadernos a mano o en un Excel que ya se volvió inmanejable. Te lo dejamos configurado con tus propios productos.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ 4 -->
+          <div class="faq-item">
+            <button class="faq-item__trigger" aria-expanded="false">
+              <span class="faq-item__question">¿Cuánto tiempo toma tener lista mi computadora o el sistema?</span>
+              <span class="faq-item__arrow" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </span>
+            </button>
+            <div class="faq-item__content">
+              <p>
+                Los servicios de soporte (formateo, mantenimiento o programas) suelen entregarse en <strong>24 a 48 horas</strong> (o el mismo día previa coordinación). Los sistemas a medida para negocio toman entre <strong>3 a 7 días</strong> dependiendo de las funciones que necesites.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ 5 -->
+          <div class="faq-item">
+            <button class="faq-item__trigger" aria-expanded="false">
+              <span class="faq-item__question">¿Hacen atención a domicilio o remoto?</span>
+              <span class="faq-item__arrow" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </span>
+            </button>
+            <div class="faq-item__content">
+              <p>
+                Ofrecemos asistencia remota para programas y revisiones rápidas mediante herramientas seguras, además de servicio presencial y recojo o entrega coordinada según tu distrito o ubicación.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BANNER FINAL DE LLAMADA A LA ACCIÓN (CTA) -->
+    <section class="cta-banner" id="contacto">
+      <div class="container cta-banner__content">
+        <div class="cta-banner__text">
+          <span class="cta-banner__badge">Atención Personalizada</span>
+          <h2 class="cta-banner__title">¿Listo para dejar tu computadora como nueva o poner orden en tu negocio?</h2>
+          <p class="cta-banner__desc">
+            Escríbenos ahora mismo. Te responderemos amablemente para darte una solución rápida, económica y garantizada.
+          </p>
+        </div>
+        <div class="cta-banner__action">
+          <a href="https://wa.me/51906718673?text=Hola%20GigaTech%20Digital%2C%20quisiera%20pedir%20un%20presupuesto%20para%20mi%20caso." class="btn btn--whatsapp btn--xl pulse-subtle" target="_blank" rel="noopener noreferrer">
+            <svg class="icon-whatsapp" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 2C6.516 2 2.019 6.495 2.019 12.011c0 1.905.539 3.738 1.562 5.32L2 22l4.825-1.547a10.01 10.01 0 0 0 5.206 1.458h.005c5.514 0 10.011-4.496 10.011-10.011 0-2.673-1.041-5.186-2.931-7.075A9.95 9.95 0 0 0 12.031 2zm0 18.271h-.004a8.29 8.29 0 0 1-4.228-1.157l-.303-.18-2.863.918.937-2.793-.198-.315a8.29 8.29 0 0 1-1.277-4.733c0-4.577 3.724-8.301 8.306-8.301 2.218 0 4.303.864 5.871 2.433a8.27 8.27 0 0 1 2.43 5.873c0 4.58-3.725 8.304-8.302 8.304zm4.551-6.216c-.249-.125-1.477-.729-1.706-.812-.229-.083-.395-.125-.561.125-.166.25-.644.812-.789.979-.145.166-.291.187-.541.062-.25-.125-1.054-.388-2.008-1.239-.743-.663-1.245-1.482-1.39-1.732-.146-.25-.016-.385.109-.509.112-.112.25-.291.375-.437.125-.145.166-.25.249-.416.083-.166.042-.312-.021-.437-.062-.125-.561-1.352-.769-1.852-.203-.487-.409-.42-.561-.428l-.479-.008c-.166 0-.437.062-.666.312-.229.25-.873.854-.873 2.081 0 1.228.894 2.414 1.019 2.581.125.166 1.76 2.688 4.263 3.769.596.257 1.061.411 1.424.526.6.19 1.145.163 1.576.099.481-.072 1.477-.604 1.685-1.187.208-.583.208-1.083.146-1.187-.063-.104-.229-.166-.479-.291z"/></svg>
+            <span>Escribir al WhatsApp (+51 906 718 673)</span>
+          </a>
+          <span class="cta-banner__subnote">Sin compromiso • Respuesta en horario continuo</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PIE DE PÁGINA (FOOTER) -->
+  <footer class="footer">
+    <div class="container footer__container">
+      <div class="footer__col footer__col--brand">
+        <a href="#" class="brand brand--footer" aria-label="GigaTech Digital - Inicio">
+          <div class="brand__logo" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+              <line x1="8" y1="21" x2="16" y2="21"></line>
+              <line x1="12" y1="17" x2="12" y2="21"></line>
+              <polyline points="7 10 10 7 13 10"></polyline>
+              <line x1="10" y1="7" x2="10" y2="13"></line>
+            </svg>
+          </div>
+          <span class="brand__name">GigaTech<span class="brand__accent">Digital</span></span>
+        </a>
+        <p class="footer__tagline">"Tu computadora rápida y tu negocio organizado, sin complicaciones."</p>
+        <p class="footer__about">
+          Especialistas en soporte técnico preventivo y correctivo para computadoras, además de desarrollo de software básico para pequeños emprendimientos.
+        </p>
+      </div>
+
+      <div class="footer__col">
+        <h4 class="footer__title">Servicios</h4>
+        <ul class="footer__links">
+          <li><a href="#servicio-formateo">Formateo y Optimización</a></li>
+          <li><a href="#servicio-mantenimiento">Mantenimiento Preventivo</a></li>
+          <li><a href="#servicio-programas">Programas de Oficina</a></li>
+          <li><a href="#servicio-sistemas">Sistemas para Negocios</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4 class="footer__title">Navegación</h4>
+        <ul class="footer__links">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#como-trabajamos">Cómo trabajamos</a></li>
+          <li><a href="#por-que-elegirnos">Beneficios</a></li>
+          <li><a href="#preguntas-frecuentes">Preguntas Frecuentes</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4 class="footer__title">Contacto Directo</h4>
+        <div class="footer__contact-box">
+          <a href="https://wa.me/51906718673?text=Hola%20GigaTech%20Digital%2C%20quisiera%20hacer%20una%20consulta." class="footer__contact-item" target="_blank" rel="noopener noreferrer">
+            <svg class="icon-inline" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>+51 906 718 673</span>
+          </a>
+          <span class="footer__schedule">
+            <svg class="icon-inline" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+            Lunes a Sábado: 8:00 am - 8:00 pm
+          </span>
+          <span class="footer__location">
+            <svg class="icon-inline" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            Lima, Perú • Atención remota y presencial
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-content">
+        <p>&copy; <span id="current-year">2026</span> GigaTech Digital. Todos los derechos reservados.</p>
+        <p class="footer__note">Diseñado con dedicación para ayudar a hogares y pequeños negocios a crecer con tecnología amigable.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WIDGET FLOTANTE DE WHATSAPP -->
+  <aside class="wa-floating-container" aria-label="Contacto flotante de WhatsApp">
+    <!-- Ventana emergente tipo mini-chat -->
+    <div class="wa-popup" id="wa-popup" role="dialog" aria-modal="false" aria-labelledby="wa-popup-title" hidden>
+      <div class="wa-popup__header">
+        <div class="wa-popup__avatar" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+          <span class="wa-popup__online-dot" aria-hidden="true"></span>
+        </div>
+        <div class="wa-popup__info">
+          <h4 id="wa-popup-title" class="wa-popup__name">GigaTech Digital</h4>
+          <span class="wa-popup__status">Normalmente responde al instante</span>
+        </div>
+        <button type="button" class="wa-popup__close" id="wa-popup-close" aria-label="Cerrar ventana de WhatsApp">
+          &times;
+        </button>
+      </div>
+
+      <div class="wa-popup__body">
+        <div class="wa-bubble">
+          <p class="wa-bubble__text">
+            ¡Hola! 👋 ¿En qué podemos ayudarte hoy?
+          </p>
+          <p class="wa-bubble__text">
+            Elige qué servicio necesitas o escríbenos directamente con tu consulta:
+          </p>
+          <span class="wa-bubble__time" id="wa-bubble-time">Ahora</span>
+        </div>
+
+        <div class="wa-quick-options">
+          <a href="https://wa.me/51906718673?text=Hola%20GigaTech%20Digital%2C%20quisiera%20cotizar%20el%20Formateo%20de%20mi%20computadora." class="wa-quick-btn" target="_blank" rel="noopener noreferrer">
+            🖥️ Formatear mi PC / Laptop
+          </a>
+          <a href="https://wa.me/51906718673?text=Hola%20GigaTech%20Digital%2C%20necesito%20un%20sistema%20para%20las%20ventas%20de%20mi%20negocio." class="wa-quick-btn" target="_blank" rel="noopener noreferrer">
+            📊 Sistema para mi negocio
+          </a>
+          <a href="https://wa.me/51906718673?text=Hola%20GigaTech%20Digital%2C%20necesito%20instalar%20Office%20y%20programas." class="wa-quick-btn" target="_blank" rel="noopener noreferrer">
+            📁 Instalación de Office / Programas
+          </a>
+        </div>
+      </div>
+
+      <div class="wa-popup__footer">
+        <a href="https://wa.me/51906718673?text=Hola%20GigaTech%20Digital%2C%20quisiera%20hacerles%20una%20consulta." class="btn btn--whatsapp btn--full" target="_blank" rel="noopener noreferrer">
+          <svg class="icon-whatsapp" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 2C6.516 2 2.019 6.495 2.019 12.011c0 1.905.539 3.738 1.562 5.32L2 22l4.825-1.547a10.01 10.01 0 0 0 5.206 1.458h.005c5.514 0 10.011-4.496 10.011-10.011 0-2.673-1.041-5.186-2.931-7.075A9.95 9.95 0 0 0 12.031 2zm0 18.271h-.004a8.29 8.29 0 0 1-4.228-1.157l-.303-.18-2.863.918.937-2.793-.198-.315a8.29 8.29 0 0 1-1.277-4.733c0-4.577 3.724-8.301 8.306-8.301 2.218 0 4.303.864 5.871 2.433a8.27 8.27 0 0 1 2.43 5.873c0 4.58-3.725 8.304-8.302 8.304zm4.551-6.216c-.249-.125-1.477-.729-1.706-.812-.229-.083-.395-.125-.561.125-.166.25-.644.812-.789.979-.145.166-.291.187-.541.062-.25-.125-1.054-.388-2.008-1.239-.743-.663-1.245-1.482-1.39-1.732-.146-.25-.016-.385.109-.509.112-.112.25-.291.375-.437.125-.145.166-.25.249-.416.083-.166.042-.312-.021-.437-.062-.125-.561-1.352-.769-1.852-.203-.487-.409-.42-.561-.428l-.479-.008c-.166 0-.437.062-.666.312-.229.25-.873.854-.873 2.081 0 1.228.894 2.414 1.019 2.581.125.166 1.76 2.688 4.263 3.769.596.257 1.061.411 1.424.526.6.19 1.145.163 1.576.099.481-.072 1.477-.604 1.685-1.187.208-.583.208-1.083.146-1.187-.063-.104-.229-.166-.479-.291z"/></svg>
+          <span>Abrir chat de WhatsApp</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Botón circular principal -->
+    <button type="button" class="wa-float-btn" id="wa-float-trigger" aria-label="Chatear por WhatsApp con GigaTech Digital" aria-haspopup="dialog" aria-expanded="false">
+      <span class="wa-float-btn__tooltip">¿Dudas? ¡Escríbenos ahora!</span>
+      <span class="wa-float-btn__badge">1</span>
+      <svg class="icon-whatsapp-float" width="34" height="34" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M12.031 2C6.516 2 2.019 6.495 2.019 12.011c0 1.905.539 3.738 1.562 5.32L2 22l4.825-1.547a10.01 10.01 0 0 0 5.206 1.458h.005c5.514 0 10.011-4.496 10.011-10.011 0-2.673-1.041-5.186-2.931-7.075A9.95 9.95 0 0 0 12.031 2zm0 18.271h-.004a8.29 8.29 0 0 1-4.228-1.157l-.303-.18-2.863.918.937-2.793-.198-.315a8.29 8.29 0 0 1-1.277-4.733c0-4.577 3.724-8.301 8.306-8.301 2.218 0 4.303.864 5.871 2.433a8.27 8.27 0 0 1 2.43 5.873c0 4.58-3.725 8.304-8.302 8.304zm4.551-6.216c-.249-.125-1.477-.729-1.706-.812-.229-.083-.395-.125-.561.125-.166.25-.644.812-.789.979-.145.166-.291.187-.541.062-.25-.125-1.054-.388-2.008-1.239-.743-.663-1.245-1.482-1.39-1.732-.146-.25-.016-.385.109-.509.112-.112.25-.291.375-.437.125-.145.166-.25.249-.416.083-.166.042-.312-.021-.437-.062-.125-.561-1.352-.769-1.852-.203-.487-.409-.42-.561-.428l-.479-.008c-.166 0-.437.062-.666.312-.229.25-.873.854-.873 2.081 0 1.228.894 2.414 1.019 2.581.125.166 1.76 2.688 4.263 3.769.596.257 1.061.411 1.424.526.6.19 1.145.163 1.576.099.481-.072 1.477-.604 1.685-1.187.208-.583.208-1.083.146-1.187-.063-.104-.229-.166-.479-.291z"/>
+      </svg>
+    </button>
+  </aside>
+
+  <!-- Script interactivo -->
+  <script src="script.js"></script>
+</body>
+</html>
